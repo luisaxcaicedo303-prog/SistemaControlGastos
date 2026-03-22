@@ -1,0 +1,146 @@
+[
+    {
+        "nuevo_gasto": 3000.0,
+        "categoria": "comida",
+        "descripcion": "uni",
+        "fecha": "2026-03-01"
+    },
+    {
+        "nuevo_gasto": 50000.0,
+        "categoria": "transporte",
+        "descripcion": "trabajo",
+        "fecha": "2026-03-01"
+    },
+    {
+        "nuevo_gasto": 5000.0,
+        "categoria": "comida",
+        "descripcion": "almuerzo",
+        "fecha": "2026-03-02"
+    },
+    {
+        "nuevo_gasto": 6000.0,
+        "categoria": "Arriendo",
+        "descripcion": "adelanto",
+        "fecha": "2026-03-03"
+    },
+    {
+        "nuevo_gasto": 4000.0,
+        "categoria": "comida",
+        "descripcion": "hogar",
+        "fecha": "2026-03-04"
+    },
+    {
+        "nuevo_gasto": 70000.0,
+        "categoria": "transporte",
+        "descripcion": "colegio",
+        "fecha": "2026-03-05"
+    },
+    {
+        "nuevo_gasto": 4000.0,
+        "categoria": "comida",
+        "descripcion": "colegio",
+        "fecha": "2026-03-07"
+    },
+    {
+        "nuevo_gasto": 500.0,
+        "categoria": "transporte",
+        "descripcion": "colegio",
+        "fecha": "2026-03-08"
+    },
+    {
+        "nuevo_gasto": 3000.0,
+        "categoria": "transporte",
+        "descripcion": "campusland",
+        "fecha": "2026-03-09"
+    },
+    {
+        "nuevo_gasto": 50000.0,
+        "categoria": "arriendo",
+        "descripcion": "casa matanza",
+        "fecha": "2026-03-10"
+    },
+    {
+        "nuevo_gasto": 3000.0,
+        "categoria": "comida",
+        "descripcion": "pastas",
+        "fecha": "2026-03-16"
+    },
+    {
+        "nuevo_gasto": 3000.0,
+        "categoria": "comida",
+        "descripcion": "almuerzo",
+        "fecha": "2026-03-17"
+    },
+    {
+        "nuevo_gasto": 4000.0,
+        "categoria": "arriendo",
+        "descripcion": "pueblo",
+        "fecha": "2026-03-18"
+    },
+    {
+        "nuevo_gasto": 4000.0,
+        "categoria": "comida",
+        "descripcion": "perro y gaseosa",
+        "fecha": "2026-03-19"
+    },
+    {
+        "nuevo_gasto": 6000.0,
+        "categoria": "transporte",
+        "descripcion": "campusland",
+        "fecha": "2026-03-20"
+    },
+    {
+        "nuevo_gasto": 1000.0,
+        "categoria": "comida",
+        "descripcion": "desayuno",
+        "fecha": "2026-03-21"
+    },
+    {
+        "nuevo_gasto": 50000.0,
+        "categoria": "transporte",
+        "descripcion": "universidad",
+        "fecha": "2026-03-21"
+    },
+    {
+        "nuevo_gasto": 3000.0,
+        "categoria": "transporte",
+        "descripcion": "curso ingles",
+        "fecha": "2026-03-21"
+    },
+    {
+        "nuevo_gasto": 6000.0,
+        "categoria": "comida",
+        "descripcion": "chocorramo y gaseosa",
+        "fecha": "2026-03-21"
+    },
+    {
+        "nuevo_gasto": 900000.0,
+        "categoria": "arriendo",
+        "descripcion": "mensualidad matanza",
+        "fecha": "2026-03-21"
+    },
+    {
+        "nuevo_gasto": 6000.0,
+        "categoria": "transporte",
+        "descripcion": "centro comercial",
+        "fecha": "2026-03-21"
+    },
+    {
+        "nuevo_gasto": 2000.0,
+        "categoria": "comida",
+        "descripcion": "almuerzo",
+        "fecha": "2026-03-21"
+    },
+    {
+        "nuevo_gasto": 2000.0,
+        "categoria": "transporte",
+        "descripcion": "pueblo",
+        "fecha": "2026-03-21"
+    },
+    {
+        "nuevo_gasto": 222222222222.0,
+        "categoria": "comida",
+        "descripcion": "comida",
+        "fecha": "2026-03-21"
+    }
+]
