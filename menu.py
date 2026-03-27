@@ -4,6 +4,7 @@ from opcion1 import registro_gasto
 from opcion3 import calcular_gastos
 from opcion4 import reporte_gasto
 from utils import pausar, limpiar
+from opcion5 import reporte_presupuesto_actual
 
 
 if __name__ == "__main__":
@@ -21,7 +22,8 @@ if __name__ == "__main__":
         print("2. Listar gastos")
         print("3. Calcular total de gasto")
         print("4. Generar reporte de gasto")
-        print("5. Salir")
+        print("5. Reporte de presupuesto")
+        print("6. Salir")
         print("""  
 =======================================================
             """)
@@ -39,7 +41,11 @@ if __name__ == "__main__":
             elif opcion == 4:
                 # ESTA ES LA LÍNEA CLAVE
                 reporte_gasto() 
-            elif opcion == 5:
+            
+            elif opcion ==5: 
+                 reporte_presupuesto_actual()
+                    
+            elif opcion == 6:
                 limpiar()
                 print("\n" + "="*50)
                 print("   ¡Gracias por usar el Control de Gastos!   ")

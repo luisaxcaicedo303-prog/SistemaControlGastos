@@ -3,8 +3,9 @@ from utils import pausar, limpiar
 import json
 import os
 from gestion_archivos import cargar_archivo, guardar_archivo
-archivo = "Gasto_diario.json"
 
+archivo = "Gasto_diario.json"
+PRESUPUESTO_TOTAL = 2000000 # <-- Aquí defines el límite de tu "alcancía"
 
 menu_categoria = ("""\n 
     
@@ -35,7 +36,17 @@ def registro_gasto():
         pausar()
         return # Regresa al menu si hay error
    
-    
+    # --- PARTE NUEVA: LÓGICA DE ALCANCIA ---
+    lista_actual = cargar_archivo(archivo)
+    gastos_acumulados = sum(g['nuevo_gasto'] for g in lista_actual)
+
+    if gastos_acumulados + nuevo_gasto > PRESUPUESTO_TOTAL:
+        print(f"\n[!] ALCANCÍA LLENA: No puedes gastar ${nuevo_gasto:,.0f}")
+        print(f"Saldo disponible: ${PRESUPUESTO_TOTAL - gastos_acumulados:,.0f}")
+        pausar()
+        return # Esto corta la función y no deja seguir pidiendo categoría
+    # ---------------------------------------
+
     limpiar()
     #LLAMAR EL MENU DE CATEGORIA
     print(menu_categoria)
@@ -90,9 +101,7 @@ def registro_gasto():
     confirm = input("\nIngrese 'S' para guardar o 'C' para cancelar: ").upper()
     
     if confirm == 'S':
-        # Cargamos los datos actuales del archivo
-        lista_actual = cargar_archivo(archivo) 
-        
+        # Nota: lista_actual ya fue cargada arriba en la validación
         # Agregamos el nuevo diccionario a esa lista
         lista_actual.append(gasto) 
         
@@ -100,6 +109,11 @@ def registro_gasto():
         guardar_archivo(archivo, lista_actual) 
         
         print("¡Gasto guardado exitosamente!")
+        
+        # Alerta opcional si se está llenando la alcancía
+        if (gastos_acumulados + nuevo_gasto) > (PRESUPUESTO_TOTAL * 0.9):
+            print("⚠️ ¡Atención! Has gastado más del 90% de tu presupuesto.")
+            
         pausar()
         
     else:
