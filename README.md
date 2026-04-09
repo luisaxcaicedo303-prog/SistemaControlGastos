@@ -27,11 +27,17 @@ Sigue estos pasos sencillos para iniciar el programa:
 Cada archivo cumple una función específica dentro del sistema:
 
 • menu.py: Es la pantalla principal donde eliges qué quieres hacer.
+
 • opcion1.py: Módulo para anotar nuevos gastos y validar el presupuesto.
+
 • opcion2.py: Te permite revisar tu historial de gastos y filtrarlos por fechas.
+
 • opcion3.py: Realiza la suma total de lo gastado por día, semana o mes.
+
 • opcion4.py: Crea reportes profesionales que puedes guardar como archivos nuevos.
+
 • opcion5.py: Muestra estadísticas avanzadas, como tu gasto más alto.
+
 • gestion_archivos.py: El cerebro que guarda todo en formato JSON para que no se pierda nada.
 
 ## 🛠️ 4. REQUISITOS
