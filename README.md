@@ -51,6 +51,6 @@ Cada archivo cumple una función específica dentro del sistema:
 • No requiere instalar librerías externas, todo funciona con herramientas básicas de Python.
 
 ## 👩‍🎓 5. CRÉDITOS
-###Luisa Fernanda Caicedo Flórez
-###Estudiante de Ingeniería de Sistemas - 3er Semestre
-###Enfocada en el desarrollo de soluciones lógicas y efectivas.
+### Luisa Fernanda Caicedo Flórez
+### Estudiante de Ingeniería de Sistemas - 3er Semestre
+### Enfocada en el desarrollo de soluciones lógicas y efectivas.
