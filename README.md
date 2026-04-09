@@ -15,13 +15,13 @@ El sistema incluye una función de "Alcancía Virtual" que controla un presupues
 ## 🚀 2. ¿CÓMO HACERLO FUNCIONAR?
 Sigue estos pasos sencillos para iniciar el programa:
 
-### UBICACIÓN: Coloca todos los archivos descargados en una sola carpeta en tu escritorio.
+ UBICACIÓN: Coloca todos los archivos descargados en una sola carpeta en tu escritorio.
 
-### EJECUCIÓN: Abre la terminal de tu computadora y entra a esa carpeta.
+ EJECUCIÓN: Abre la terminal de tu computadora y entra a esa carpeta.
 
-### INICIO: Escribe el comando python menu.py y presiona la tecla Enter.
+ INICIO: Escribe el comando python menu.py y presiona la tecla Enter.
 
-### OPERACIÓN: Usa los números de tu teclado para elegir opciones del menú.
+ OPERACIÓN: Usa los números de tu teclado para elegir opciones del menú.
 
 ## 📁 3. ESTRUCTURA Y ARCHIVOS
 Cada archivo cumple una función específica dentro del sistema:
